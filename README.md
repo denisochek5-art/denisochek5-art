@@ -18,10 +18,6 @@
 - **Switch Map / Nexus Control:** автоматический сбор топологии по **LLDP + SNMPv3** и интерактивная карта коммутаторов.
 - Строгая гигиена секретов: изоляция учётных данных через **Ansible Vault**, `.gitignore`, GitHub Secret Scanning и Push Protection.
 
-## Другие репозитории
-
-- **[sysadmin-labs](https://github.com/denisochek5-art/sysadmin-labs)** — сетевые шпаргалки и базовые заметки по администрированию.
-
 ## Стек и инструменты
 
 - **Автоматизация и код:** Python 3, Ansible, Ansible Vault, PowerShell, Bash
